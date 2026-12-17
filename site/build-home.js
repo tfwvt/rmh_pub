@@ -166,7 +166,7 @@ export function homeSections(SITE, writingData) {
     // title and laurels beside it; the logline, about text, buttons and sponsor below in two columns.
     out.featuredFilm = `
       <div class="wrap film-top">
-        <p class="eyebrow film-eyebrow">Now in development · Feature screenplay</p>
+        <p class="eyebrow film-eyebrow">Now in development · Narrative short film</p>
         <figure class="film-media">
           <img src="${esc(f.image)}" alt="${esc(f.imageAlt)}" width="1276" height="661" loading="lazy">
         </figure>

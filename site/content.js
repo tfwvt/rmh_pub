@@ -72,7 +72,7 @@ window.SITE = {
     {
       // A teaser for No Kidding Around; it links to the film's own page, as does the band at the bottom of this section.
       title: "No Kidding Around",
-      kind: "Feature screenplay · In development",
+      kind: "Narrative short film · In development",
       role: "Writer · Producer · Co-director",
       image: "assets/img/film-no-kidding-around.webp",
       imageAlt: "An empty classroom in disarray, a child’s open lunchbox on the floor",

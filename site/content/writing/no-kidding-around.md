@@ -1,7 +1,7 @@
 ---
 title: No Kidding Around
 kind: film
-label: Feature screenplay
+label: Narrative short film
 dek: "Three ordinary school days—alive with humor, connection, and innocence—are shattered by gun violence. In the aftermath, the familiar chorus of thoughts, prayers, and deflection reveals a tragedy that has become disturbingly routine."
 image: assets/img/film-no-kidding-around.webp
 legacy:
